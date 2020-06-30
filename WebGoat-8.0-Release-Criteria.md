@@ -40,4 +40,4 @@
 # WebGoat 8.2 (include 'WebWolf' ?)
 * ClickJacking
 * CORS
-* Session Fixation ??
+* Session Fixation ???
