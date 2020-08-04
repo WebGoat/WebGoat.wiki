@@ -346,6 +346,10 @@ try {
 
 ![SQLi Mitigation 6](https://raw.githubusercontent.com/PiAil/pwning-webgoat/master/images/wiki_owasp_webgoat/sqli-mitigation-6.png)
 
+9. SQLi mitigation 9 
+
+   Ans =   '/**/or/**/'1'='1
+
 10.  
 ![Warning](https://raw.githubusercontent.com/PiAil/pwning-webgoat/master/images/wiki_owasp_webgoat/warning.png)   Buggy lesson with the last version, a call to http://localhost:8080/WebGoat/SqlInjection/servers send back an error. 
 
