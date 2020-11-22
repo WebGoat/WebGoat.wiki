@@ -9,4 +9,7 @@
  - [Forking WebGoat in GitHub](https://github.com/WebGoat/WebGoat/wiki/Forking-WebGoat-in-GitHub)
  - [Important Links and Contacts](https://github.com/WebGoat/WebGoat/wiki/Important-Links-and-Contacts)
 
-## [FAQ](https://github.com/WebGoat/WebGoat/wiki/FAQ)
+## FAQ
+ - [FAQ](https://github.com/WebGoat/WebGoat/wiki/FAQ)
+## Developer Getting Started Guide
+ - [Getting Started Guide](https://github.com/WebGoat/WebGoat/wiki/Developer-Getting-Started)
