@@ -44,6 +44,16 @@ There are several options to run WebGoat (and WebWolf):
     ``` 
 + Download the released and build jar files and run using Java 11
     + [Standalone WebGoat 8.1](https://github.com/WebGoat/WebGoat/releases/)
+    ``` 	
+    # Check if default ports 8080, 9001, 9090 are not taken or use the export (set for windows) below to change the defaults.
+    export WEBGOAT_PORT=8080
+    export WEBGOAT_HSQLPORT=9001
+    export WEBWOLF_PORT=9090
+    java -jar webgoat-server-8.1.0.jar -Dfile.encoding=UTF-8
+    #then in another shell
+    java -jar webwolf-8.1.0.jar
+    ``` 
+
 + Use the all-in-one docker container which contains a reverse proxy and both WebGoat and WebWolf which start in the correct order
     + [Docker WebGoat 8.1](https://hub.docker.com/r/webgoat/goatandwolf/)
     ```
