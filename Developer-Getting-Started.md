@@ -21,8 +21,38 @@ Pull requests require that a contributor signs an agreement. Otherwise the pull 
 * (optionally) docker (e.g. Docker Desktop for Windows, MacOS)
 * Browser to test manually: Safari, Firefox, Chrome, Edge
 
+## Free ports
+
+When you build or run the application with default settings make sure that the following ports are not in use:
+* 8080
+* 9001
+* 9090
+
 ## Building from Maven
 
+git clone https://github.com/youraccount:webgoat.git
+cd WebGoat
+git checkout -b yourbranch
 mvn clean install 
+
+## Default components
+
+The Java build results in two ‘executable’ jar files:
+* WebGoat in webgoat-server/target
+* WebWolf in webwolf/target
+
+## Run WebGoat from generated jar
+
+java -jar webgoat-server/target/webgoat-server-v8.2.0-SNAPSHOT.jar
+
+This starts WebGoat with the UI on
+http://127.0.0.1:8080/WebGoat
+And an hsql database on port 9001 which has persistent data stored in .webgoat folder
+
+## Run WebWolf from generated jar
+
+java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
+
+This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connected to the database on port 9001
 
 (TODO more instructions will come)
