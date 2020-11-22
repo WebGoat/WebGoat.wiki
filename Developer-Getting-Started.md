@@ -55,4 +55,8 @@ java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
 
 This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connected to the database on port 9001
 
+## First time usage
+
+When you open WebGoat for the first time, you will see the login screen. If you do not have a username and password, then you can use the register function to create a new user. As long as you do not delete the .webgoat folder that username and your results will be present when you use it the next time. Even if you stop and start the application.
+
 (TODO more instructions will come)
