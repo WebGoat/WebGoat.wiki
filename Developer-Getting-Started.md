@@ -43,7 +43,7 @@ The Java build results in two ‘executable’ jar files:
 
 ## Run WebGoat from generated jar
 
-java -jar webgoat-server/target/webgoat-server-v8.2.0-SNAPSHOT.jar
+    java -jar webgoat-server/target/webgoat-server-v8.2.0-SNAPSHOT.jar
 
 This starts WebGoat with the UI on
 http://127.0.0.1:8080/WebGoat
@@ -51,7 +51,7 @@ And an hsql database on port 9001 which has persistent data stored in .webgoat f
 
 ## Run WebWolf from generated jar
 
-java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
+    java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
 
 This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connected to the database on port 9001
 
