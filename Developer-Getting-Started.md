@@ -64,12 +64,17 @@ When you open WebGoat for the first time, you will see the login screen. If you 
 At the root level there is a overall parent pom.xml which contains all the references to all components of WebGoat and WebWolf.
 Below this level there are a few main folders:
 * webgoat-container
+  * A maven java project that contains the core or framework of the WebGoat application
+  * application-webgoat.properties is the main property file used for Spring Boot
 * webgoat-lessons
+  * Folder that contains a lot of sub maven project folders, where each folder is a lesson on its own
 * webgoat-server
+  * Contains the Spring Boot application for WebGoat
+  * org.owasp.webgoat.StartWebGoat.java is the main class
 * webwolf
   * Contains the Spring Boot application for WebWolf
-  > * org.owasp.webwolf.WebWolf.java is the main class
-** application-webwolf.properties is the main property file for Spring Boot
+  * org.owasp.webwolf.WebWolf.java is the main class
+  * application-webwolf.properties is the main property file for Spring Boot
 * webgoat-integration-tests
 
 
