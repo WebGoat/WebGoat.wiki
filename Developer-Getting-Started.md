@@ -59,4 +59,19 @@ This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connect
 
 When you open WebGoat for the first time, you will see the login screen. If you do not have a username and password, then you can use the register function to create a new user. As long as you do not delete the .webgoat folder that username and your results will be present when you use it the next time. Even if you stop and start the application.
 
+## Project structure
+
+At the root level there is a overall parent pom.xml which contains all the references to all components of WebGoat and WebWolf.
+Below this level there are a few main folders:
+* webgoat-container
+* webgoat-lessons
+* webgoat-server
+* webwolf
+** Contains the Spring Boot application for WebWolf
+** org.owasp.webwolf.WebWolf.java is the main class
+** application-webwolf.properties is the main property file for Spring Boot
+* webgoat-integration-tests
+
+
+
 (TODO more instructions will come)
