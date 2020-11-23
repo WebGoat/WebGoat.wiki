@@ -67,8 +67,8 @@ Below this level there are a few main folders:
 * webgoat-lessons
 * webgoat-server
 * webwolf
-** Contains the Spring Boot application for WebWolf
-** org.owasp.webwolf.WebWolf.java is the main class
+  * Contains the Spring Boot application for WebWolf
+  > * org.owasp.webwolf.WebWolf.java is the main class
 ** application-webwolf.properties is the main property file for Spring Boot
 * webgoat-integration-tests
 
