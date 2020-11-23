@@ -77,6 +77,9 @@ Below this level there are a few main folders:
   * application-webwolf.properties is the main property file for Spring Boot
 * webgoat-integration-tests
 
+## Building your own WebGoat lesson
+
+WebGoat comes with an built-in lesson on how to build your own WebGoat lesson. Make sure you first complete this exercise before you try to add a new lesson.
 
 
 (TODO more instructions will come)
