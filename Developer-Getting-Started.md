@@ -30,10 +30,10 @@ When you build or run the application with default settings make sure that the f
 
 ## Building from Maven
 
-git clone https://github.com/youraccount:webgoat.git
-cd WebGoat
-git checkout -b yourbranch
-mvn clean install 
+    git clone https://github.com/yourgitaccount/WebGoat.git
+    cd WebGoat
+    git checkout -b yourbranch
+    mvn clean install 
 
 ## Default components
 
@@ -80,6 +80,6 @@ Below this level there are a few main folders:
 ## Building your own WebGoat lesson
 
 WebGoat comes with an built-in lesson on how to build your own WebGoat lesson. Make sure you first complete this exercise before you try to add a new lesson.
-
+![Lesson for writing a lesson](https://zubcevicdotcom.files.wordpress.com/2020/11/schermafbeelding-2020-11-23-om-20.53.23.png)
 
 (TODO more instructions will come)
