@@ -15,6 +15,7 @@
   * [SQL Injection (introduction)](#sql-injection-introduction)
   * [SQL Injection (advanced)](#sql-injection-advanced)
   * [SQL Injection (mitigation)](#sql-injection-mitigation)
+  * [Path Traversal](#path-traversal)
 - [**(A2) Broken Authentification:**](#a2-broken-authentification)
   * [Secure Passwords](#secure-passwords)
   * [Password reset](#password-reset)
@@ -399,6 +400,10 @@ def sql_injection_mitigation_10():
   
 sql_injection_mitigation_10()
 ```
+
+##### Path Traversal
+
+TODO: Missing right now
 
 #### **(A2) Broken Authentification:**
 
