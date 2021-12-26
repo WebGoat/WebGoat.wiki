@@ -15,8 +15,8 @@ Pull requests require that a contributor signs an agreement. Otherwise the pull 
 ## Pre-requisites
 
 * Windows, MacOS, Linux operating system
-* Maven 3.5 or higher
-* Java 11 up to Java 13 (which are both tested in the Travis build)
+* Maven 3.8 or higher
+* Java 17
 * An IDE will be handy: e.g. Visual Studio Code, Eclipse or IntelliJ. Make sure that the IDE has the extensions to support Lombok.
 * (optionally) docker (e.g. Docker Desktop for Windows, MacOS)
 * Browser to test manually: Safari, Firefox, Chrome, Edge
@@ -43,7 +43,7 @@ The Java build results in two ‘executable’ jar files:
 
 ## Run WebGoat from generated jar
 
-    java -jar webgoat-server/target/webgoat-server-v8.2.0-SNAPSHOT.jar
+    java -jar webgoat-server/target/webgoat-server-v8.2.3-SNAPSHOT.jar
 
 This starts WebGoat with the UI on
 http://127.0.0.1:8080/WebGoat
@@ -51,7 +51,7 @@ And an hsql database on port 9001 which has persistent data stored in .webgoat f
 
 ## Run WebWolf from generated jar
 
-    java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
+    java -jar webwolf/target/webwolf-v8.2.3-SNAPSHOT.jar
 
 This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connected to the database on port 9001
 
