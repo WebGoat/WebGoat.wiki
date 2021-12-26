@@ -38,9 +38,9 @@ There are several options to run WebGoat (and WebWolf):
 + Fork/Clone the repository, checkout the develop branch, build the artifacts using Java 11 and Maven 3.6+, and run the archives.
     ``` 	
     mvn clean install
-    java -jar webgoat-server/target/webgoat-server-v8.2.0-SNAPSHOT.jar
+    java -jar webgoat-server/target/webgoat-server-v8.2.3-SNAPSHOT.jar
     #then in another shell
-    java -jar webwolf/target/webwolf-v8.2.0-SNAPSHOT.jar
+    java -jar webwolf/target/webwolf-v8.2.3-SNAPSHOT.jar
     ``` 
 + Download the released and build jar files and run using Java 11
     + [Standalone WebGoat 8.1](https://github.com/WebGoat/WebGoat/releases/)
