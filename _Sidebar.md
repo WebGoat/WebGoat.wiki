@@ -1,5 +1,5 @@
 # News
- - [Milestone release WebGoat 8](https://github.com/WebGoat/WebGoat/wiki/Milestone-release-8)
+ - [Latest release WebGoat v8.2.2 Sept 2021](https://github.com/WebGoat/WebGoat/releases/tag/v8.2.2)
  - [User management active](https://github.com/WebGoat/WebGoat/wiki/User-management)
  - [Simplified development](https://github.com/WebGoat/WebGoat/wiki/Simplified-development)
  - [Exploits/Solutions](https://github.com/WebGoat/WebGoat/wiki/Main-Exploits)
