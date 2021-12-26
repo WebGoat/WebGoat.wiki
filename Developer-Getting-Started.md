@@ -14,9 +14,9 @@ Pull requests require that a contributor signs an agreement. Otherwise the pull 
 
 ## Pre-requisites
 
-* Windows, MacOS, Linux operating system
+* Windows, MacOS, Linux operating system (also used in GitHub Actions build pipelines
 * Maven 3.8 or higher
-* Java 17
+* Java 17 hotspot type
 * An IDE will be handy: e.g. Visual Studio Code, Eclipse or IntelliJ. Make sure that the IDE has the extensions to support Lombok.
 * (optionally) docker (e.g. Docker Desktop for Windows, MacOS)
 * Browser to test manually: Safari, Firefox, Chrome, Edge
