@@ -39,6 +39,8 @@ Subscribe to the WebGoat mailing list at owasp-webgoat@lists.owasp.org.
 
 Post your question to owasp-webgoat@lists.owasp.org
 
+Look on [Gitter](https://gitter.im/OWASPWebGoat/community)
+
 <a name="forking"/>
 
 ##  How do I contribute to the code i.e. fork/commit?
