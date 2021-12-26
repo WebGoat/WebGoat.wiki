@@ -12,7 +12,7 @@ Before contacting webgoat support at webgoat at owasp.org or posting to the [Web
 
 1. [Q: How do I contribute to the code i.e. fork/commit?](#forking)
 
-1. [Q: How can I run WebGoat 8 when using Java 11](#java11)
+1. [Q: How can I run WebGoat v8.2.2 when using Java 17](#java17)
 
 
 <a name="bug-report"/>
@@ -47,12 +47,12 @@ Look on [Gitter](https://gitter.im/OWASPWebGoat/community)
 
 Check out our instructions on [Forking WebGoat in GitHub](https://github.com/WebGoat/WebGoat/wiki/Forking-WebGoat-in-GitHub).
 
-<a name="java11"/>
+<a name="java17"/>
 
-## How can I run WebGoat 8 when using Java 11 or higher?
+## How can I run WebGoat v8.2.2 when using Java 17 or higher?
 
-The latest releases and develop branch require Java 11, warnings can be suppressed by using the --add-modules parameter:
+The latest releases and develop branch require Java 17. For some lessons and zero-warnings some additional Java command line arguments are required.
 
 ```
-java --add-modules java.xml.bind -jar webgoat-server-8.0.0.VERSION.jar
+java -jar webgoat-server-v8.2.2.jar
 ```
