@@ -37,23 +37,21 @@ When you build or run the application with default settings make sure that the f
 
 ## Default components
 
-The Java build results in two ‘executable’ jar files:
-* WebGoat in webgoat-server/target
-* WebWolf in webwolf/target
+The Java build results in **one** ‘executable’ jar file:
+* WebGoat in the target directory that looks similar to webgoat-server-v8.2.3-SNAPSHOT.jar
 
 ## Run WebGoat from generated jar
 
     java -jar webgoat-server/target/webgoat-server-v8.2.3-SNAPSHOT.jar
 
+or 
+
+    men spring-boot:run
+
 This starts WebGoat with the UI on
 http://127.0.0.1:8080/WebGoat
 And an hsql database on port 9001 which has persistent data stored in .webgoat folder
-
-## Run WebWolf from generated jar
-
-    java -jar webwolf/target/webwolf-v8.2.3-SNAPSHOT.jar
-
-This starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf whixh is connected to the database on port 9001
+And starts WebWolf with an UI on http://127.0.0.1:9090/WebWolf which is connected to the database on port 9001
 
 ## First time usage
 
@@ -62,24 +60,15 @@ When you open WebGoat for the first time, you will see the login screen. If you 
 ## Project structure
 
 At the root level there is a overall parent pom.xml which contains all the references to all components of WebGoat and WebWolf.
-Below this level there are a few main folders:
-* webgoat-container
-  * A maven java project that contains the core or framework of the WebGoat application
-  * application-webgoat.properties is the main property file used for Spring Boot
-* webgoat-lessons
-  * Folder that contains a lot of sub maven project folders, where each folder is a lesson on its own
-* webgoat-server
-  * Contains the Spring Boot application for WebGoat
-  * org.owasp.webgoat.StartWebGoat.java is the main class
-* webwolf
-  * Contains the Spring Boot application for WebWolf
-  * org.owasp.webwolf.WebWolf.java is the main class
-  * application-webwolf.properties is the main property file for Spring Boot
-* webgoat-integration-tests
+All sources can be found in the **src** folder:
+* **src/main**
+  * All code for WebGoat and WebWolf and the individual lessons
+* **src/test**
+  * All unit test code for the lessons
+* **src/it**
+  * All integration test code
 
 ## Building your own WebGoat lesson
 
 WebGoat comes with an built-in lesson on how to build your own WebGoat lesson. Make sure you first complete this exercise before you try to add a new lesson.
-![Lesson for writing a lesson](https://zubcevicdotcom.files.wordpress.com/2020/11/schermafbeelding-2020-11-23-om-20.53.23.png)
 
-(TODO more instructions will come)
