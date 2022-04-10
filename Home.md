@@ -35,33 +35,24 @@ WebWolf depends on WebGoat and requires that WebGoat is started first.
 Both WebGoat and WebWolf are runnable jar files. Make sure the following ports are available: 80, 8080, 9090, 9001 when running locally.
 
 There are several options to run WebGoat (and WebWolf):
-+ Fork/Clone the repository, checkout the develop branch, build the artifacts using Java 11 and Maven 3.6+, and run the archives.
++ Fork/Clone the repository, checkout the develop branch, build the artifacts using Java 17 and Maven 3.8+, and run the archives.
     ``` 	
-    mvn clean install
-    java -jar webgoat-server/target/webgoat-server-v8.2.3-SNAPSHOT.jar
-    #then in another shell
-    java -jar webwolf/target/webwolf-v8.2.3-SNAPSHOT.jar
+    ./mvnw clean install
+    ./mvnw spring-boot:run 
     ``` 
-+ Download the released and build jar files and run using Java 11
-    + [Standalone WebGoat 8.1](https://github.com/WebGoat/WebGoat/releases/)
++ Download the released and build jar files and run using Java 17
+    + [Standalone WebGoat 8.2.3](https://github.com/WebGoat/WebGoat/releases/)
     ``` 	
     # Check if default ports 8080, 9001, 9090 are not taken or use the export (set for windows) below to change the defaults.
     export WEBGOAT_PORT=8080
     export WEBGOAT_HSQLPORT=9001
     export WEBWOLF_PORT=9090
-    java -jar webgoat-server-8.1.0.jar -Dfile.encoding=UTF-8
-    #then in another shell
-    java -jar webwolf-8.1.0.jar
+    java -jar webgoat-server-v8.2.3.jar
     ``` 
 
 + Use the all-in-one docker container which contains a reverse proxy and both WebGoat and WebWolf which start in the correct order
-    + [Docker WebGoat 8.1](https://hub.docker.com/r/webgoat/goatandwolf/)
+    + [Docker WebGoat 8.2.3 and beyond](https://hub.docker.com/r/webgoat/webgoat/)
     ```
-    docker run -d -p 80:8888 -p 8080:8080 -p 9090:9090 -e TZ=Europe/Amsterdam webgoat/goatandwolf:latest
+    docker run -d -p 8080:8080 -p 9090:9090 -e TZ=Europe/Amsterdam webgoat/webgoat:latest
     ``` 
 
-# Older releases
-* [Docker WebGoat 7.1](https://hub.docker.com/r/webgoat/webgoat-7.1/)
-* [Standalone WebGoat 7.1](https://github.com/WebGoat/WebGoat/releases/)
-* [WebGoat 7.0.1](https://github.com/WebGoat/WebGoat/releases/tag/7.0.1)
-* [WebGoat Legacy releases](https://github.com/WebGoat/WebGoat-Legacy/releases)
