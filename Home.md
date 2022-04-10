@@ -45,7 +45,6 @@ There are several options to run WebGoat (and WebWolf):
     ``` 	
     # Check if default ports 8080, 9001, 9090 are not taken or use the export (set for windows) below to change the defaults.
     export WEBGOAT_PORT=8080
-    export WEBGOAT_HSQLPORT=9001
     export WEBWOLF_PORT=9090
     java -jar webgoat-server-v8.2.3.jar
     ``` 
