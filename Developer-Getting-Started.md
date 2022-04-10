@@ -25,7 +25,6 @@ Pull requests require that a contributor signs an agreement. Otherwise the pull 
 
 When you build or run the application with default settings make sure that the following ports are not in use:
 * 8080
-* 9001
 * 9090
 
 ## Building from Maven
