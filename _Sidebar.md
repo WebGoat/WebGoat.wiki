@@ -1,5 +1,4 @@
 # News
- - [Latest release WebGoat v8.2.2 Sept 2021](https://tracker.iplocation.net/txjp/)
  - [User management active](https://github.com/WebGoat/WebGoat/wiki/User-management)
  - [Simplified development](https://github.com/WebGoat/WebGoat/wiki/Simplified-development)
  - [Exploits/Solutions](https://github.com/WebGoat/WebGoat/wiki/Main-Exploits)
